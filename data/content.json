@@ -2220,22 +2220,22 @@
         "image": "/assets/img/uploads/1796576647159-messenger-creation-fe402995-f4fd-44ab-8e48-a3fc21fde84c.jpg"
       },
       {
-        "id": "p1796576915012",
-        "name": "Nový produkt",
-        "category": "Přilby",
-        "description": "",
-        "price": "0 Kč",
-        "status": "Na objednávku",
-        "image": ""
-      },
-      {
         "id": "p1796576919245",
         "name": "Puklice na štít-římská (PU 08)",
         "category": "Puklice na štíty (umba)",
-        "description": "Leštěna puklice z plechu 2 mm.Prohnutá,připadně jde vyrobit i rovná.",
+        "description": "Leštěna puklice z plechu 2 mm.Puklice je prohnutá,případně jde vyrobit i rovná.",
         "price": "550 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796577157050-messenger-creation-ccc074ea-db8b-4c8d-966e-a670941c42c2.jpg"
+      },
+      {
+        "id": "p1796576915012",
+        "name": "Leštěná puklice-umbo PU 09)",
+        "category": "Puklice na štíty (umba)",
+        "description": "Leštěna puklice z plechu 2 mm.Puklice je prohnutá,případně jde vyrobit i rovná.",
+        "price": "580 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796577899178-messenger-creation-2d01f135-a8f5-4d58-b58e-247c0bc37833.jpg"
       }
     ],
     "categories": [
