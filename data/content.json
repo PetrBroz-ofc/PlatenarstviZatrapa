@@ -2182,6 +2182,33 @@
         "price": "1750 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796568605348-messenger-creation-c78ea01b-70f9-476f-a88e-21a3a27003aa.jpg"
+      },
+      {
+        "id": "p1796575542151",
+        "name": "Pěstní štítek-pukléř (PS 10)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Pěstní štítek vyrobený z bukové překližky 10mm,puklice 2mm,hrana okovaná plechem 1,3mm.Držatko kov/dřevo.Průměr cca 31cm.",
+        "price": "1850 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796575726436-messenger-creation-680a33fb-a26b-4469-9883-aff17bf559df.jpg"
+      },
+      {
+        "id": "p1796575849466",
+        "name": "Pěstní štítek-pukléř (PS 11)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Pěstní štítek vyrobený z bukové překližky 10mm,puklice 2mm,hrana okovaná plechem 1,3mm.Držatko kov/dřevo.Průměr cca 31cm.",
+        "price": "2100 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796575971280-messenger-creation-e42e4408-97fa-4864-bb34-8f19f274e631.jpg"
+      },
+      {
+        "id": "p1796576053394",
+        "name": "Pěstní štítek-pukléř (PS 12)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Odlehčený pěstní štítek vyrobený z překližky 10mm,ručně kanelovaná puklice 1,5mm,hrana okovaná plechem 1 mm.Držatko kov/dřevo.Průměr cca 31cm.",
+        "price": "2250 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796576215145-messenger-creation-bc51d403-23d6-42d6-8abc-956dee74dab1.jpg"
       }
     ],
     "categories": [
