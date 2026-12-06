@@ -2155,6 +2155,15 @@
         "price": "2250 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796566578075-messenger-creation-f93437fa-deba-4c74-b550-beb0a76ac9f9.jpg"
+      },
+      {
+        "id": "p1796566912171",
+        "name": "Pěstní štítek-pukléř",
+        "category": "Štíty a pěstní štítky",
+        "description": "Štítek vyrobený z bukové překližky 8mm.Zadní strana potažená plátnem.Držátko z bukového dřeva.Okraj lano a surová kůže.Puklice 2mm ručně překovaná.Průměr štítku cca 32,5cm.\n",
+        "price": "1800 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796567217221-messenger-creation-4c1010be-2aca-45d8-a88e-2dd6bf7e098e.jpg"
       }
     ],
     "categories": [
