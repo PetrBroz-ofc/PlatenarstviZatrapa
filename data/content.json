@@ -1965,7 +1965,7 @@
   "catalog": {
     "eyebrow": "Katalog",
     "title": "Vybrané výrobky",
-    "description": "Přehled části sortimentu. Rozměry a provedení lze upravit podle zakázky. Při objednávání uvádějte kód v závorce za názvem(např. ZB 01)",
+    "description": "Přehled části sortimentu. Rozměry a provedení lze upravit podle zakázky. V objednávce uvádějte název a kód v závorce.",
     "products": [
       {
         "id": "p001",
