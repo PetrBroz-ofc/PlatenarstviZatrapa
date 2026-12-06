@@ -2245,6 +2245,15 @@
         "price": "2750 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796580237407-messenger-creation-ca493b86-536b-4a62-b0d5-67ca40401821.jpg"
+      },
+      {
+        "id": "p1796580370380",
+        "name": "Renesančni štítek (PS 15)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Štítek vyrobený z plechu 1,5mm,držátko kombinace dřevo/kov.Rozměry cca v30cm,š 28cm.Štítek je určený k technickému šermu lehči zbraní.",
+        "price": "2050 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796580662039-messenger-creation-5669840a-1836-4908-84a2-0b5ece6b4ac9.jpg"
       }
     ],
     "categories": [
