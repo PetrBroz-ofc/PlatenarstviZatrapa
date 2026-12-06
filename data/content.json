@@ -1969,7 +1969,7 @@
     "products": [
       {
         "id": "p001",
-        "name": "Pěstní štítek",
+        "name": "Pěstní štítek (PS 01)",
         "description": "Pěstní štítek, 1,5 mm kanelovaný. Má háček na zavěšení na opasek. Hmotnost 1,115 kg.",
         "price": "2 100 Kč",
         "status": "Skladem",
@@ -1978,7 +1978,7 @@
       },
       {
         "id": "p002",
-        "name": "Slezská miska",
+        "name": "Slezská miska (OS 01)",
         "description": "Vyrobeno za tepla, plech 2 mm. Průměr cca 21,5 cm, hloubka cca 3 cm.",
         "price": "480 Kč",
         "status": "Skladem",
@@ -1987,7 +1987,7 @@
       },
       {
         "id": "p003",
-        "name": "Kalota",
+        "name": "Kalota (PR 01)",
         "description": "Vyrobena z plechu 2 mm. Přilba nemá polstr, počítá se s batvatem (není součástí). Kožený řemen s dvoubodovým uchycením.",
         "price": "6 300 Kč",
         "status": "Na objednávku",
@@ -1996,7 +1996,7 @@
       },
       {
         "id": "p004",
-        "name": "Puklice na štít — umbo",
+        "name": "Puklice na štít — umbo (PU 01)",
         "description": "Plech válcovaný za tepla, 2 mm. Rozměrny(přibližné)-vnitřní průměr 15 cm, venkovní průměr 19 cm, výška cca 4,5 cm. \nPuklice skladem maji 4 díry,na přání jde udělat jiný počet děr nebo ponechat bez děr.",
         "price": "345 Kč / ks",
         "status": "Skladem",
@@ -2005,7 +2005,7 @@
       },
       {
         "id": "p101",
-        "name": "Pěstní štítek (pukléř)",
+        "name": "Pěstní štíte-pukléř (PS 02)",
         "category": "Štíty a pěstní štítky",
         "description": "Pěstní štítek vyrobený z bukové překližky 10 mm, puklice 2 mm, držátko kombinace kov/dřevo.",
         "price": "1950 Kč",
@@ -2014,7 +2014,7 @@
       },
       {
         "id": "p102",
-        "name": "Rondely (terčíky) — hladké",
+        "name": "Rondely (terčíky) — hladké (ZB 01)",
         "category": "Části zbrojí",
         "description": "Rondely (terčíky) na ochranu loktů/kolen, průměr cca 113 cm, materiál plech 1,5 mm. Broušený matný povrch. Cena za pár 450 Kč.",
         "price": " 240 Kč /ks",
@@ -2023,7 +2023,7 @@
       },
       {
         "id": "p103",
-        "name": "Rondely (terčíky) — tepané",
+        "name": "Rondely (terčíky) — tepané (ZB 02)",
         "category": "Části zbrojí",
         "description": "Rondely (terčíky) s tepaným (kladivovým) povrchem, průměr cca 13 cm, materiál plech 1,5 mm. Cena za pár 450Kč.",
         "price": "240 Kč / ks",
@@ -2032,7 +2032,7 @@
       },
       {
         "id": "p104",
-        "name": "Puklice na štít — umbo",
+        "name": "Puklice na štít — umbo (PU 02)",
         "category": "Puklice na štíty (umba)",
         "description": " Puklice-předlisovaná(material se nezeslabuje,narozdíl od puklic bouchaných do misek) a následně ručně překovaná.Materiál plech 2 mm. Rozměry(přibližné): venkovní průměr 19 cm, rozteč děr 17 cm, vnitřní průměr 13,5 cm, výška cca 5 cm.",
         "price": "480 Kč / ks",
@@ -2041,7 +2041,7 @@
       },
       {
         "id": "p105",
-        "name": "Puklice na štít — Scutum",
+        "name": "Puklice na štít — Scutum (PU 03)",
         "category": "Puklice na štíty (umba)",
         "description": "Ručně vyrobená puklice na římský legionářský štít (Scutum), tzv. imperiálního typu. Materiál plech 2,0 mm, rozměry cca 20×20 cm, vnitřní průměr 15 cm, výška 4 cm. Puklice není zakřivená, prohnutí dle potřeb zákazníka je možné za příplatek.",
         "price": "450 Kč / ks",
@@ -2050,7 +2050,7 @@
       },
       {
         "id": "p1792424831269",
-        "name": "Puklice na štít-umbo",
+        "name": "Puklice na štít-umbo (PU 04)",
         "category": "Puklice na štíty (umba)",
         "description": "Puklice z plechu 2mm. Vnitřní průměr 13cm,celkový průměr cca 19cm.",
         "price": "480 Kč.",
@@ -2059,7 +2059,7 @@
       },
       {
         "id": "p1792433299067",
-        "name": "Pěstní štítek",
+        "name": "Pěstní štítek (PU 03)",
         "category": "Štíty a pěstní štítky",
         "description": "Pěstní štítek z bukové překližky 10mm,potažený plátnem a okovaným okrajem(1,3mm). \nPuklice 2,5mm. Na přání lze vyrobit i v jiné barvě plátna,např.červené nebo černo-bílé.",
         "price": "2400 Kč",
@@ -2068,7 +2068,7 @@
       },
       {
         "id": "p106",
-        "name": "Ramena",
+        "name": "Ramena (ZB 03)",
         "category": "Části zbrojí",
         "description": "Plátová ramena, plech 1,5 mm, řemínky z kvalitní kůže, vnitřní černý nátěr.",
         "price": "3 450 Kč / pár",
@@ -2077,7 +2077,7 @@
       },
       {
         "id": "p1792602926804",
-        "name": "Puklice kanelovaná",
+        "name": "Puklice kanelovaná (PU 05)",
         "category": "Puklice na štíty (umba)",
         "description": "Puklice ručně kanelovaná,vyrobeno z plechu 1,5mm. Vnitřní průměr cca 15cm,venkovní cca 19cm.",
         "price": "960 Kč",
@@ -2086,7 +2086,7 @@
       },
       {
         "id": "p1792610884195",
-        "name": "",
+        "name": "Lebka (PR 02)",
         "category": "Přilby",
         "description": "Lebka vykována za tepla z jednoho kusu plechu 2mm. Polstrování ručně šité-materiál len,vycpané vlněnou plstí. Výrobek je inspirován přilbou uloženou v Muzeu zbraní v Polsku. Více fotografií naleznete v galerii. Skladem mám jeden ukázkový kus,jehož vnitřní rozměry jsou cca 17,5 krát 20,5cm(obvod přibližně 60cm). ",
         "price": "9300 Kč",
@@ -2095,7 +2095,7 @@
       },
       {
         "id": "p1792753533419",
-        "name": "Puklice na štít-kanelovaná",
+        "name": "Puklice na štít-kanelovaná (PU 06)",
         "category": "Puklice na štíty (umba)",
         "description": "Puklice na štít broušená a kanelovaná.Materiál plech 1,5 mm,kanelovaním je buklice výrazně zpevněná.Rozměry(přibližné)- vnitřní průměr 15 cm,venkovní průměr 19 cm,výška 4,5-5 cm. Vhodné  na LARP(např. na elfí štíty), nebo na pukléře 15. stol. (na technický šerm).",
         "price": "420 Kč",
@@ -2104,7 +2104,7 @@
       },
       {
         "id": "p1792753803790",
-        "name": "Puklice na štít",
+        "name": "Puklice na štít (PU 07)",
         "category": "Puklice na štíty (umba)",
         "description": "Puklice na štít,plech(válcovaný za studena) 1,5 mm.Rozměry(přibližné)-vnitrni průměr 15 cm,venkovni průměr 19cm,výška 5 cm.Vhodné na osazení štítů na LARP.\nJe možné vyrobit i v i z plechu1,3 m-cena 285 Kč.\nJe možné vyrobit i z plechu 2 mm(cena 330 Kč).",
         "price": "300 Kč",
@@ -2113,7 +2113,7 @@
       },
       {
         "id": "p1794383741801",
-        "name": "Nákolenky",
+        "name": "Nákolenky (ZB 04)",
         "category": "Části zbrojí",
         "description": "Ručně vyklepané nákolenky,plech 1,5mm.Po obvodu dirky na přišití např.na prošívané kalhoty. Lze případně použít i jako lokty nebo ramena.Průměr cca 12 cm",
         "price": "1050 Kč.",
@@ -2122,7 +2122,7 @@
       },
       {
         "id": "p1794650927450",
-        "name": "Kónická přilba (\"Normanka\")",
+        "name": "Kónická přilba (PR 03) ",
         "category": "Přilby",
         "description": "Přilba vyrobená \"za tepla\",z plechu 2 mm. Částecně nakovano z venkovni strany,aby se materiál nezeslabil proboucháním. Nánosnik 2,5mm. Přilba má ponechaný hrubši povrch a nemá vývaz,použiva se na batvat.",
         "price": "3900 Kč",
@@ -2131,7 +2131,7 @@
       },
       {
         "id": "p1796564234928",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř (PS 04)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek z bukové překližky,přední strana dvě vrstvy lněného plátna,zadni strana je také potažena plátnem.Okraj lano a surová kůže.Držátko z bukového dřeva.Puklice 2 mm.Průměr cca 31cm.",
         "price": "1650 Kč",
@@ -2140,7 +2140,7 @@
       },
       {
         "id": "p1796565916735",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř (PS 05)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek vyrobený z bukové překližky 6mm.Okraj je lano a surová kůže.Zadní strana je potažená plátnem.Dřevěné madlo.Puklice kanelovaná a černěná 1,5mm.Průměr cca 33 cm.",
         "price": "1850 Kč",
@@ -2149,7 +2149,7 @@
       },
       {
         "id": "p1796566284343",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř (PS 06)",
         "category": "Štíty a pěstní štítky",
         "description": "Větší pěstní štítek vyrobený z bukové překližky 6mm.Okraj lano a surová kůže,zadní strana potažená platnem.Dřevěné madlo.Puklice ručně kanelovaná a černěná z plechu 1,5mm.Průměr cca 38,5cm.",
         "price": "2250 Kč",
@@ -2158,7 +2158,7 @@
       },
       {
         "id": "p1796566912171",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř (PS 07)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek vyrobený z bukové překližky 8mm.Zadní strana potažená plátnem.Držátko z bukového dřeva.Okraj lano a surová kůže.Puklice 2mm ručně překovaná.Průměr štítku cca 32,5cm.\n",
         "price": "1800 Kč",
@@ -2167,7 +2167,7 @@
       },
       {
         "id": "p1796567827085",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř (PS 08)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek vyrobený z bukové překližky 6mm,okraj lano a surová kůže.Zadní strana potažená plátnem,dřevěné držátko.Puklice ručně kanelovaná a černěná(plech 1,5mm).\nPrůměr štítku cca 34cm.",
         "price": "2100 Kč",
@@ -2176,7 +2176,7 @@
       },
       {
         "id": "p1796568291833",
-        "name": "Pěstní štítek-pukléř",
+        "name": "Pěstní štítek-pukléř(PS 09)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek vyrobený z překližky 8mm,okraj lano a surová kůže.Zadní strana potažená hnědým plátnem,držátko bukové dřevo.Puklice 2mm.\nPrůměr cca 33,5mm.",
         "price": "1650 Kč",
