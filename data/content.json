@@ -2236,6 +2236,15 @@
         "price": "580 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796577899178-messenger-creation-2d01f135-a8f5-4d58-b58e-247c0bc37833.jpg"
+      },
+      {
+        "id": "p1796579963890",
+        "name": "Pěstní štítek-pukléř (PS 14)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Lehký pěstní štít z lipového dřeva,puklice ručně překovaná z plechu 2mm.Průměr cca 32cm.",
+        "price": "2750 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796580237407-messenger-creation-ca493b86-536b-4a62-b0d5-67ca40401821.jpg"
       }
     ],
     "categories": [
