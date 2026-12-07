@@ -2317,6 +2317,15 @@
         "price": "2200 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796668941589-messenger-creation-f513e7ff-12c9-46b4-9c95-d000ecbc9af7.jpg"
+      },
+      {
+        "id": "p1796668965302",
+        "name": "Nákolenky (ZB 07)",
+        "category": "Části zbrojí",
+        "description": "Nákolenky se středovou kanelou.Vykováno z plechu 2mm.",
+        "price": "2550 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796669127766-messenger-creation-b4b763e1-e2ab-4b95-a6b2-e1b34122b66c.jpg"
       }
     ],
     "categories": [
