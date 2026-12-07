@@ -2344,6 +2344,15 @@
         "price": "1250 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796669539264-messenger-creation-e2162578-0de9-4c47-b4f1-5c511ce2fe8b.jpg"
+      },
+      {
+        "id": "p1796669589167",
+        "name": "Ramena (ZB 09)",
+        "category": "Části zbrojí",
+        "description": "Jednoduchá ramena,broušený a následně černěný povrch.Plech 1,5 mm.",
+        "price": "1350 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796669747008-messenger-creation-af25f389-31bb-447e-8989-c800eb2af084.jpg"
       }
     ],
     "categories": [
