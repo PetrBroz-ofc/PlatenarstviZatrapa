@@ -2299,6 +2299,15 @@
         "price": "3200 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796660245995-messenger-creation-b08d6442-720d-41bf-b73f-a4c1ac7f46b8.jpg"
+      },
+      {
+        "id": "p1796660313994",
+        "name": "Kónická přilba (PR 08)",
+        "category": "Přilby",
+        "description": "Přilba je vyrobená z plechu 1,5mm,nánosník a očnice 2mm.Vzhledem ke slabšímu plechu je vhodná jen na scénický/divadelní šerm a Larp!Na železné bitvy a tvrdší šerm doporučuji přilby 2mm.Přilba je bez vývazu,při používání se počítá z vycpávanou čapkou zvanou batvat.Přilba má řemínek pod bradu z dvoubodovým uchycením.",
+        "price": "3500 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796660458188-messenger-creation-eb242041-4a96-4000-b85d-a14f0c5990f8.jpg"
       }
     ],
     "categories": [
