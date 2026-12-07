@@ -2326,6 +2326,15 @@
         "price": "2550 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796669127766-messenger-creation-b4b763e1-e2ab-4b95-a6b2-e1b34122b66c.jpg"
+      },
+      {
+        "id": "p1796669190226",
+        "name": "Ramena (ZB 08)",
+        "category": "Části zbrojí",
+        "description": "Jednoduchá ramena tvaru kapky,hrubši povrch(viditelné stopy od kladiva).Plech 1,5mm.",
+        "price": "990 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796669332345-messenger-creation-48791591-32a4-4a60-badb-7a7c2d590bdb.jpg"
       }
     ],
     "categories": [
