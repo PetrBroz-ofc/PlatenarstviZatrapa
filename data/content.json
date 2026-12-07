@@ -2263,6 +2263,15 @@
         "price": "2700 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796641191978-messenger-creation-595f32fa-511d-416b-9076-a781313f7580.jpg"
+      },
+      {
+        "id": "p1796659274726",
+        "name": "Kónická přilba (PR 04)",
+        "category": "Přilby",
+        "description": "Přilba vyrobená \"za tepla\" z plechu 2mm.Je částečně nakovaná z venkovní strany,aby se zabránilo ztenčení materiálu.Přilba je bez vývazu,při používání se počítá z vycpávanou čapkou zvanou batvat.Přilba má řemínek pod bradu z dvoubodovým uchycením.",
+        "price": "3900 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796659388519-messenger-creation-1a396668-8445-4f20-9a26-12af65388f2c.jpg"
       }
     ],
     "categories": [
