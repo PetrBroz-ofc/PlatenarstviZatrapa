@@ -2308,6 +2308,15 @@
         "price": "3500 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796660458188-messenger-creation-eb242041-4a96-4000-b85d-a14f0c5990f8.jpg"
+      },
+      {
+        "id": "p1796668635240",
+        "name": "Nákolenky (ZB 06)",
+        "category": "Části zbrojí",
+        "description": "Nákolenky,vykováno z plechu 2mm.",
+        "price": "2200 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796668941589-messenger-creation-f513e7ff-12c9-46b4-9c95-d000ecbc9af7.jpg"
       }
     ],
     "categories": [
