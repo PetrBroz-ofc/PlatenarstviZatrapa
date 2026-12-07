@@ -1968,6 +1968,15 @@
     "description": "Přehled části sortimentu. Rozměry a provedení lze upravit podle zakázky. V objednávce uvádějte název a kód v závorce.",
     "products": [
       {
+        "id": "p1796564234928",
+        "name": "Pěstní štítek-pukléř (PS 04)",
+        "category": "Štíty a pěstní štítky",
+        "description": "Štítek z bukové překližky,přední strana dvě vrstvy lněného plátna,zadni strana je také potažena plátnem.Okraj lano a surová kůže.Držátko z bukového dřeva.Puklice 2 mm.Průměr cca 31cm.",
+        "price": "1650 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796564718492-messenger-creation-bf64cb44-27b5-4da7-a247-31ee5df86682.jpg"
+      },
+      {
         "id": "p001",
         "name": "Pěstní štítek (PS 01)",
         "description": "Pěstní štítek, 1,5 mm kanelovaný. Má háček na zavěšení na opasek. Hmotnost 1,115 kg.",
@@ -2128,15 +2137,6 @@
         "price": "3900 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1794652436132-messenger-creation-8c1ad692-6422-45b9-abed-cb6482000eaa.jpg"
-      },
-      {
-        "id": "p1796564234928",
-        "name": "Pěstní štítek-pukléř (PS 04)",
-        "category": "Štíty a pěstní štítky",
-        "description": "Štítek z bukové překližky,přední strana dvě vrstvy lněného plátna,zadni strana je také potažena plátnem.Okraj lano a surová kůže.Držátko z bukového dřeva.Puklice 2 mm.Průměr cca 31cm.",
-        "price": "1650 Kč",
-        "status": "Skladem",
-        "image": "/assets/img/uploads/1796564718492-messenger-creation-bf64cb44-27b5-4da7-a247-31ee5df86682.jpg"
       },
       {
         "id": "p1796565916735",
