@@ -1980,7 +1980,7 @@
         "id": "p002",
         "name": "Slezská miska (OS 01)",
         "description": "Vyrobeno za tepla, plech 2 mm. Průměr cca 21,5 cm, hloubka cca 3 cm.",
-        "price": "480 Kč",
+        "price": "480 Kč8",
         "status": "Skladem",
         "image": "/assets/img/produkty/slezska-miska.jpg",
         "category": "Ostatní"
@@ -2254,6 +2254,15 @@
         "price": "2050 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796580662039-messenger-creation-5669840a-1836-4908-84a2-0b5ece6b4ac9.jpg"
+      },
+      {
+        "id": "p1796641178380",
+        "name": "Ramena (ZB 05)",
+        "category": "Části zbrojí",
+        "description": "Plátova ramena,material 1,5mm.Ramena se přivazují k řemínku,který je přišitý k prošívanici.",
+        "price": "2700 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796641191978-messenger-creation-595f32fa-511d-416b-9076-a781313f7580.jpg"
       }
     ],
     "categories": [
