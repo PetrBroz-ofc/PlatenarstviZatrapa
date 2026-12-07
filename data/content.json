@@ -1969,21 +1969,12 @@
     "products": [
       {
         "id": "p1796564234928",
-        "name": "Pěstní štítek-pukléř (PS 04)",
+        "name": "Pěstní štítek-pukléř (PS 01)",
         "category": "Štíty a pěstní štítky",
         "description": "Štítek z bukové překližky,přední strana dvě vrstvy lněného plátna,zadni strana je také potažena plátnem.Okraj lano a surová kůže.Držátko z bukového dřeva.Puklice 2 mm.Průměr cca 31cm.",
         "price": "1650 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796564718492-messenger-creation-bf64cb44-27b5-4da7-a247-31ee5df86682.jpg"
-      },
-      {
-        "id": "p001",
-        "name": "Pěstní štítek (PS 01)",
-        "description": "Pěstní štítek, 1,5 mm kanelovaný. Má háček na zavěšení na opasek. Hmotnost 1,115 kg.",
-        "price": "2 100 Kč",
-        "status": "Skladem",
-        "image": "/assets/img/produkty/pestni-stit.jpg",
-        "category": "Štíty a pěstní štítky"
       },
       {
         "id": "p002",
@@ -2017,7 +2008,7 @@
         "name": "Pěstní štítek-pukléř (PS 02)",
         "category": "Štíty a pěstní štítky",
         "description": "Pěstní štítek vyrobený z bukové překližky 10 mm, puklice 2 mm, držátko kombinace kov/dřevo.",
-        "price": "2200 Kč",
+        "price": "2100 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796564294808-messenger-creation-eb066305-4449-4997-9bb8-6058b203d8c3.jpg"
       },
@@ -2074,6 +2065,15 @@
         "price": "2400 Kč",
         "status": "Na objednávku",
         "image": "/assets/img/uploads/1792433682162-messenger-creation-3585f5d4-942f-4443-a290-a74ef8bd296d.jpg"
+      },
+      {
+        "id": "p001",
+        "name": "Pěstní štítek (PS 04)",
+        "description": "Pěstní štítek, 1,5 mm kanelovaný. Má háček na zavěšení na opasek. Hmotnost 1,115 kg.",
+        "price": "2 100 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/produkty/pestni-stit.jpg",
+        "category": "Štíty a pěstní štítky"
       },
       {
         "id": "p106",
