@@ -2353,6 +2353,15 @@
         "price": "1350 Kč",
         "status": "Skladem",
         "image": "/assets/img/uploads/1796669747008-messenger-creation-af25f389-31bb-447e-8989-c800eb2af084.jpg"
+      },
+      {
+        "id": "p1796812286148",
+        "name": "Přezky (OS 02)",
+        "category": "Ostatní",
+        "description": "Železná přezka na řemínek 2cm široký",
+        "price": "60 Kč",
+        "status": "Skladem",
+        "image": "/assets/img/uploads/1796812408348-messenger-creation-11fe88a9-c026-40a1-9094-2c47ff812d61.jpg"
       }
     ],
     "categories": [
