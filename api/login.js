@@ -55,6 +55,7 @@ module.exports = async (req, res) => {
   const isValid = auth.timingSafeEqualStr(providedPassword, ADMIN_PASSWORD);
 
   if (!isValid) {
+    await new Promise((r) => setTimeout(r, 500));
     res.setHeader('Set-Cookie', cookie);
     res.status(401).json({ ok: false, error: 'Nesprávné heslo.' });
     return;
